@@ -1,0 +1,27 @@
+[package]
+name = "nuclei-rust"
+version = "0.1.0"
+edition = "2021"
+description = "Fast, template-based vulnerability scanner in Rust — inspired by nuclei"
+license = "MIT"
+repository = "https://github.com/fzsys-com/nuclei-rust"
+keywords = ["security", "vulnerability", "scanner", "nuclei", "pentest"]
+categories = ["command-line-utilities", "network", "web-programming"]
+
+[dependencies]
+clap = { version = "4", features = ["derive", "env"] }
+reqwest = { version = "0.12", features = ["rustls-tls", "gzip", "json"] }
+tokio = { version = "1", features = ["full"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+serde_yaml = "0.9"
+anyhow = "1"
+color-eyre = "0.6"
+regex = "1"
+futures = "0.3"
+rand = "0.8"
+url = "2"
+indicatif = "0.17"
+
+[dev-dependencies]
+wiremock = "0.6"
